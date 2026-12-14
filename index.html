@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just A Rather Very Short Activity</title>
+</head>
+<body>
+
+    <style>
+        html, body
+        {
+            width: 100%;
+            height: 100%;
+            overflow-x: hidden;
+        }
+        #container
+        {
+            display: grid;
+        }
+        #Q1
+        {
+            font-size: 50px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            position: relative;
+            left: 100px;
+            top: 10px;
+            user-select: none;
+
+        }
+        #Im1
+        {
+            user-select: none;
+            background-color: rgb(185, 125, 103);
+            height: 375px;
+            width: 650px;
+            position: relative;
+            top: 50px;
+            left: 125px;
+        }
+        #ch1
+        {
+            position: absolute;
+            left: 50%;
+            top: 10em;
+        }
+        #ch2
+        {
+            position: absolute;
+            left: 50%;
+            top: 20em;
+        }
+        #ch3
+        {
+            position: absolute;
+            left: 50%;
+            top: 30em;
+        }
+        #ch4
+        {
+            position: absolute;
+            left: 50%;
+            top: 40em;
+        }
+        #NextBtn1
+        {
+            position: absolute;
+            left: 57%;
+            top: 55em;
+            width: 20em;
+            height: 3em;
+            border-radius: 10px;
+            border: 5px solid black;       
+        }
+        .buttons1
+        {
+            user-select: none;
+            width: 40rem;
+            height: 5em;
+            border-radius: 10px;
+            border: 5px solid black;
+
+        }
+
+        /* container 2 \/ */
+
+        #container2
+        {
+            display: none;
+        }
+
+        #Q2
+        {
+            font-size: 50px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            position: relative;
+            left: 100px;
+            top: 10px;
+            user-select: none;
+            max-width: 1000px;
+        }
+        #Im2
+        {
+            user-select: none;
+            background-color: rgb(185, 125, 103);
+            height: 375px;
+            width: 650px;
+            position: relative;
+            top: 50px;
+            left: 125px;
+        }
+        #ch1C2
+        {
+            position: absolute;
+            left: 50%;
+            top: 10em;
+        }
+        #ch2C2
+        {
+            position: absolute;
+            left: 50%;
+            top: 20em;
+        }
+        #ch3C2
+        {
+            position: absolute;
+            left: 50%;
+            top: 30em;
+        }
+        #ch4C2
+        {
+            position: absolute;
+            left: 50%;
+            top: 40em;
+        }
+        #NextBtn2
+        {
+            position: absolute;
+            left: 57%;
+            top: 55em;
+            width: 20em;
+            height: 3em;
+            border-radius: 10px;
+            border: 5px solid black;       
+        }
+        .buttons2
+        {
+            user-select: none;
+            width: 40em;
+            height: 5em;
+            border-radius: 10px;
+            border: 5px solid black;
+        }
+
+
+        /* container 3 \/ */
+
+        #container3
+        {
+            display: none;
+        }
+
+        #Q3
+        {
+            font-size: 50px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            position: relative;
+            left: 100px;
+            top: 10px;
+            user-select: none;
+            max-width: 1000px;
+        }
+        #Im3
+        {
+            user-select: none;
+            background-color: rgb(185, 125, 103);
+            height: 375px;
+            width: 650px;
+            position: relative;
+            top: 50px;
+            left: 125px;
+        }
+        #ch1C3
+        {
+            position: absolute;
+            left: 50%;
+            top: 10em;
+        }
+        #ch2C3
+        {
+            position: absolute;
+            left: 50%;
+            top: 20em;
+        }
+        #ch3C3
+        {
+            position: absolute;
+            left: 50%;
+            top: 30em;
+        }
+        #ch4C3
+        {
+            position: absolute;
+            left: 50%;
+            top: 40em;
+        }
+        #NextBtn3
+        {
+            position: absolute;
+            left: 57%;
+            top: 55em;
+            width: 20em;
+            height: 3em;
+            border-radius: 10px;
+            border: 5px solid black;       
+        }
+        .buttons3
+        {
+            user-select: none;
+            width: 40em;
+            height: 5em;
+            border-radius: 10px;
+            border: 5px solid black;
+        }
+
+        /* container 4 \/ */
+
+        #container4
+        {
+            display: none;
+        }
+
+        #Q4
+        {
+            font-size: 50px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            position: relative;
+            left: 100px;
+            top: 10px;
+            user-select: none;
+            max-width: 1000px;
+        }
+        #Im4
+        {
+            user-select: none;
+            background-color: rgb(185, 125, 103);
+            height: 375px;
+            width: 650px;
+            position: relative;
+            top: 50px;
+            left: 125px;
+        }
+        #ch1C4
+        {
+            position: absolute;
+            left: 50%;
+            top: 10em;
+        }
+        #ch2C4
+        {
+            position: absolute;
+            left: 50%;
+            top: 20em;
+        }
+        #ch3C4
+        {
+            position: absolute;
+            left: 50%;
+            top: 30em;
+        }
+        #ch4C4
+        {
+            position: absolute;
+            left: 50%;
+            top: 40em;
+        }
+        #NextBtn4
+        {
+            position: absolute;
+            left: 57%;
+            top: 55em;
+            width: 20em;
+            height: 3em;
+            border-radius: 10px;
+            border: 5px solid black;       
+        }
+        .buttons4
+        {
+            user-select: none;
+            width: 40em;
+            height: 5em;
+            border-radius: 10px;
+            border: 5px solid black;
+        }
+
+        /* container 5 \/ */
+
+        #container5
+        {
+            display: none;
+        }
+
+        #Q5
+        {
+            font-size: 50px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            position: relative;
+            left: 100px;
+            top: 10px;
+            user-select: none;
+            max-width: 1000px;
+        }
+        #Im5
+        {
+            user-select: none;
+            background-color: rgb(185, 125, 103);
+            height: 375px;
+            width: 650px;
+            position: relative;
+            top: 50px;
+            left: 125px;
+        }
+        #ch1C5
+        {
+            position: absolute;
+            left: 50%;
+            top: 10em;
+        }
+        #ch2C5
+        {
+            position: absolute;
+            left: 50%;
+            top: 20em;
+        }
+        #ch3C5
+        {
+            position: absolute;
+            left: 50%;
+            top: 30em;
+        }
+        #ch4C5
+        {
+            position: absolute;
+            left: 50%;
+            top: 40em;
+        }
+        #NextBtn5
+        {
+            position: absolute;
+            left: 57%;
+            top: 55em;
+            width: 20em;
+            height: 3em;
+            border-radius: 10px;
+            border: 5px solid black;       
+        }
+        .buttons5
+        {
+            user-select: none;
+            width: 40em;
+            height: 5em;
+            border-radius: 10px;
+            border: 5px solid black;
+        }
+        
+
+        /* container 6 \/ */
+
+        #container6
+        {
+            display: none;
+        }
+
+        /*BRO THIS IS THE DECORATION \/ AAA*/
+
+        .wrong
+        {
+            animation-name: redwr;
+            animation-duration: 800ms;
+            animation-iteration-count: 1;
+            animation-direction: normal;
+            animation-fill-mode: forwards;
+        }
+
+        @keyframes redWr{
+
+            0%{background-color: rgb(255, 255, 255);}
+            100%{background-color: rgb(207, 36, 36);}
+        }
+
+    </style>
+
+    <!-- Guys..... If you see this code, C++ is sunshines and rainbows compared to this......-->
+
+    <div id="container">
+        <h2 id="Q1">Where did Komedya originate?</h2>
+        <img id="Im1" src="images/Komedya1.jpg">
+
+        <div id="ch1" class="buttons1"><p class="text">Spain</p></div>
+        <div id="ch2" class="buttons1"><p class="text">Mexico</p></div>
+        <div id="ch3" class="buttons1"><p class="text">America</p></div>
+        <div id="ch4" class="buttons1"><p class="text">China</p></div>
+        <div id="NextBtn1">next</div>
+    </div>
+
+    <div id="container2">
+        <h2 id="Q2">This part of Komedya is a poem presented at the beginning of the preformance.</h2>
+        <img id="Im2" src="images/Komedya2.jpg">
+
+        <div id="ch1C2" class="buttons2"><p class="text">Entrada</p></div>
+        <div id="ch2C2" class="buttons2"><p class="text">Loa</p></div>
+        <div id="ch3C2" class="buttons2"><p class="text">Torneo</p></div>
+        <div id="ch4C2" class="buttons2"><p class="text">Battala</p></div>
+        <div id="NextBtn2">next</div>
+    </div>
+
+    <div id="container3">
+        <h2 id="Q3">This part of Komedya uses magical or special effects during the preformance.</h2>
+        <img id="Im3" src="">
+
+        <div id="ch1C3" class="buttons3"><p class="text">Entrada</p></div>
+        <div id="ch2C3" class="buttons3"><p class="text">Loa</p></div>
+        <div id="ch3C3" class="buttons3"><p class="text">Magica</p></div>
+        <div id="ch4C3" class="buttons3"><p class="text">Torneo</p></div>
+        <div id="NextBtn3">next</div>
+    </div>
+
+    <div id="container4">
+        <h2 id="Q4">It usually shows battles between 2 kingdoms</h2>
+        <img id="Im4" src="">
+
+        <div id="ch1C4" class="buttons4"><p class="text">Loa</p></div>
+        <div id="ch2C4" class="buttons4"><p class="text">Magica</p></div>
+        <div id="ch3C4" class="buttons4"><p class="text">Entrada</p></div>
+        <div id="ch4C4" class="buttons4"><p class="text">Battala</p></div>
+        <div id="NextBtn4">next</div>
+    </div>
+
+    <div id="container5">
+        <h2 id="Q5">A contest or tournament between warriors or opposing groups.</h2>
+        <img id="Im5" src="">
+
+        <div id="ch1C5" class="buttons5"><p class="text">Loa</p></div>
+        <div id="ch2C5" class="buttons5"><p class="text">Magica</p></div>
+        <div id="ch3C5" class="buttons5"><p class="text">Entrada</p></div>
+        <div id="ch4C5" class="buttons5"><p class="text">Torneo</p></div>
+        <div id="NextBtn5">end quiz</div>
+    </div>
+
+    <div id="container6">
+        <h2 id="score">Your score is: </h2>
+    </div>
+
+    <audio src="audio/chrisiex1-correct-156911.mp3"id="R"></audio>
+    <audio src="audio/eritnhut1992-buzzer-or-wrong-answer-20582.mp3" id="W"></audio>
+
+    <script src="temp.js">
+        // next buttons \/
+
+    const n1 = document.getElementById("NextBtn1")
+    const n2 = document.getElementById("NextBtn2")
+    const n3 = document.getElementById("NextBtn3")
+    const n4 = document.getElementById("NextBtn4")
+    const n5 = document.getElementById("NextBtn5")
+
+    // containers \/
+
+    const c1 = document.getElementById("container")
+    const c2 = document.getElementById("container2")
+    const c3 = document.getElementById("container3")
+    const c4 = document.getElementById("container4")
+    const c5 = document.getElementById("container5")
+    const c6 = document.getElementById("container6")
+
+    // oh no \/
+
+    const ch1 = document.getElementById("ch1")
+    const ch2 = document.getElementById("ch2")
+    const ch3 = document.getElementById("ch3")
+    const ch4 = document.getElementById("ch4")
+
+    // -------------------------------------------
+
+    const ch1c2 = document.getElementById("ch1C2")
+    const ch2c2 = document.getElementById("ch2C2")
+    const ch3c2 = document.getElementById("ch3C2")
+    const ch4c2 = document.getElementById("ch4C2")
+
+    // -------------------------------------------
+
+    const ch1c3 = document.getElementById("ch1C3")
+    const ch2c3 = document.getElementById("ch2C3")
+    const ch3c3 = document.getElementById("ch3C3")
+    const ch4c3 = document.getElementById("ch4C3")
+
+    // -------------------------------------------
+
+    const ch1c4 = document.getElementById("ch1C4")
+    const ch2c4 = document.getElementById("ch2C4")
+    const ch3c4 = document.getElementById("ch3C4")
+    const ch4c4 = document.getElementById("ch4C4")
+
+    // -------------------------------------------
+
+    const ch1c5 = document.getElementById("ch1C5")
+    const ch2c5 = document.getElementById("ch2C5")
+    const ch3c5 = document.getElementById("ch3C5")
+    const ch4c5 = document.getElementById("ch4C5")
+
+    const btns = document.querySelectorAll(".buttons1")
+    const btns2 = document.querySelectorAll(".buttons2")
+    const btns3 = document.querySelectorAll(".buttons3")
+    const btns4 = document.querySelectorAll(".buttons4")
+    const btns5 = document.querySelectorAll(".buttons5")
+
+    const scoredisplay = document.getElementById("score")
+
+    // audio
+
+    const r = document.getElementById("R")
+    const w = document.getElementById("W")
+
+    let q1 = false
+    let q2 = false
+    let q3 = false
+    let q4 = false
+    let q5 = false
+
+    let score = 0
+
+    btns.forEach(e => {
+
+        e.addEventListener('click', () => {
+
+            switch (true) {
+                case e.textContent.trim() === "Spain":
+                    q1 = true
+                    r.play()
+                    e.textContent = "CORRECT"
+                    console.log("yes")
+                    score++
+                    break;
+            
+                default:
+                    w.play()
+                    q1 = true
+                    e.textContent = "WRONG"
+                    console.log("no")
+                    e.classList.add("wrong")
+                    e.removeEventListener('click')
+                    break;
+            }
+        })
+
+    })
+
+    btns2.forEach(e => {
+
+        e.addEventListener('click', () => {
+
+            switch (true) {
+                case e.textContent.trim() === "Loa":
+                    q2 = true
+                    r.play()
+                    e.textContent = "CORRECT"
+                    score++
+                    break;
+            
+                default:
+                    w.play()
+                    q2 = true
+                    e.textContent = "WRONG"
+                    break;
+            }
+        })
+
+    })
+
+    btns3.forEach(e => {
+
+        e.addEventListener('click', () => {
+
+            switch (true) {
+                case e.textContent.trim() === "Magica":
+                    q3 = true
+                    r.play()
+                    e.textContent = "CORRECT"
+                    score++
+                    break;
+            
+                default:
+                    w.play()
+                    q3 = true
+                    e.textContent = "WRONG"
+                    break;
+            }
+        })
+
+    })
+
+    btns4.forEach(e => {
+
+        e.addEventListener('click', () => {
+
+            switch (true) {
+                case e.textContent.trim() === "Battala":
+                    q4 = true
+                    r.play()
+                    e.textContent = "CORRECT"
+                    score++
+                    break;
+            
+                default:
+                    w.play()
+                    q4 = true
+                    e.textContent = "WRONG"
+                    e.classList.add(".wrong")
+                    break;
+            }
+        })
+
+    })
+
+    btns5.forEach(e => {
+
+        e.addEventListener('click', () => {
+
+            switch (true) {
+                case e.textContent.trim() === "Torneo":
+                    q5 = true
+                    r.play()
+                    e.textContent = "CORRECT"
+                    score++
+                    break;
+            
+                default:
+                    w.play()
+                    q5 = true
+                    e.textContent = "WRONG"
+                    break;
+            }
+        })
+
+    })
+
+    // NEXT BUTTON LOGIC DOWN THERE \/ AAAAAA
+
+    n1.addEventListener('click', () => 
+    {
+        if (q1)
+        {
+            c1.style.display = "none"
+            c2.style.display = "grid"
+        }
+        else
+        {
+            n1.textContent = "Answer this before going to the next page"
+        }
+    })
+
+    n2.addEventListener('click', () => 
+    {
+        if (q2)
+        {
+            c2.style.display = "none"
+            c3.style.display = "grid"
+        }
+        else
+        {
+            n2.textContent = "Answer this before going to the next page"
+        }
+    })
+
+    n3.addEventListener('click', () => 
+    {
+        if (q3)
+        {
+            c3.style.display = "none"
+            c4.style.display = "grid"
+        }
+        else
+        {
+            n3.textContent = "Answer this before going to the next page"
+        }
+    })
+
+    n4.addEventListener('click', () => 
+    {
+        if (q4)
+        {
+            c4.style.display = "none"
+            c5.style.display = "grid"
+        }
+        else
+        {
+            n4.textContent = "Answer this before going to the next page"
+        }
+    })
+
+    n4.addEventListener('click', () => 
+    {
+        if (q4)
+        {
+            c5.style.display = "none"
+            c6.style.display = "grid"
+        }
+        else
+        {
+            n4.textContent = "Answer this before going to the next page"
+        }
+    })
+    </script>
+
+</body>
+</html>
